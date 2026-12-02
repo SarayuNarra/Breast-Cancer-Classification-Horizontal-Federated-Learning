@@ -1,0 +1,5 @@
+Method,Privacy_Unit,Noise_Multiplier,Epsilon,Delta,Accuracy,Precision,Recall,F1,ROC_AUC
+Client-level DP FedAvg,Hospital/Client,5.0,5.86,0.00001,76.11,79.51,80.50,76.08,80.50
+Patient-level DP SGD,Individual Patient,3.0,5.61,0.00001,54.87,58.10,58.25,54.85,63.62
+Patient-level DP Adam,Individual Patient,3.0,5.61,0.00001,78.76,79.89,73.86,75.16,87.02
+Patient-level DP + Masking,Individual Patient,1.5,12.34,0.00001,69.91,69.01,70.22,69.04,78.91
